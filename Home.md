@@ -27,6 +27,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - construct a cave allegory using the Unity terrain tool http://docs.unity3d.com/Manual/terrain-UsingTerrains.html (note that it CANNOT make caves; you'll have to construct some of it using cubes)
 - label each part of your diagram using the Text UI tool https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-text
 - if you forgot how to use a part of Unity, see the video tutorials here http://unity3d.com/learn/tutorials/topics/interface-essentials
+- NO CODE ALLOWED, NO PLAYER CONTROLLERS ALLOWED, just pose a single static Camera at your scene
 - [example](http://i.imgur.com/BHS2sXC.jpg)
 
 ***
