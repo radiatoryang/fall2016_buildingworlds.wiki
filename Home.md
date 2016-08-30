@@ -34,4 +34,6 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 LINK TO YOUR CAVE ALLEGORY WEBGL PLAYERS BELOW HERE
 ***
 
-* EXAMPLE: Robert Yang https://radiatoryang.itch.io/shapeshit
+EXAMPLE: 
+* your name (e.g. Robert Yang)
+* link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
