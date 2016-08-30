@@ -22,9 +22,15 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ![](http://faculty.washington.edu/smcohen/320/platoscave.gif)
 # WEEK 1, due Sep 9: CAVE ALLEGORY
-- watch https://www.youtube.com/watch?v=UQfRdl3GTw4 // read https://en.wikipedia.org/wiki/Allegory_of_the_Cave 
-- make sure you import default assets (in Unity: Assets > Import Package > Environment)
+- watch https://www.youtube.com/watch?v=UQfRdl3GTw4 and/or read https://en.wikipedia.org/wiki/Allegory_of_the_Cave 
+- make sure you import default 3D Environment assets (in Unity: Assets > Import Package > Environment)
 - construct a cave allegory using the Unity terrain tool http://docs.unity3d.com/Manual/terrain-UsingTerrains.html (note that it CANNOT make caves; you'll have to construct some of it using cubes)
 - label each part of your diagram using the Text UI tool https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-text
 - if you forgot how to use a part of Unity, see the video tutorials here http://unity3d.com/learn/tutorials/topics/interface-essentials
-- example: http://dl.dropboxusercontent.com/u/19887116/webplayer_allegory/webplayer_allegory.html
+- [example](http://i.imgur.com/BHS2sXC.jpg)
+
+***
+LINK TO YOUR CAVE ALLEGORY WEBGL PLAYERS BELOW HERE
+***
+
+* EXAMPLE: Robert Yang https://radiatoryang.itch.io/shapeshit
