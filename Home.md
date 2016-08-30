@@ -1,0 +1,30 @@
+### RESOURCES:
+- this [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) talks about the 3 most common things you'll be doing in Unity C# code
+- [Unity's free tutorials are actually not bad](https://unity3d.com/learn/tutorials) if you have no dev experience
+- [Catlike Coding](http://catlikecoding.com/unity/tutorials/) is probably the best free Unity tutorial site ever, and especially recommended for people with prior dev experience
+
+### TO TURN IN JOURNALS:
+- click a Journal page (see sidebar to the right) and then click "Edit" button near the top
+- add your response at the bottom, sign it with your name
+
+### HOW TO EXPORT WEBGL AND TURN IN PROJECTS
+0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
+1. in Unity, switch to WebGL build target, and click "Build" (if WebGL is not enabled, re-install Unity and make sure to also install the WebGL module during installation)
+2. in Windows Explorer or OSX Finder, ZIP the entire folder that Unity produces..... on Windows, right-click on folder and select "Send To >> Compressed Folder"... on Mac OSX, right-click on folder and select "Compress Items"
+3. on itch.io, create a new game; select "HTML" format; upload the ZIP file; change dimensions to 1000 x 800; click "Save" at bottom;
+4. on itch.io, click "view page" or browse to your game's actual page; verify it works
+5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public")
+6. (you can also host your games on your own web server, if you know how to do that)
+
+***
+STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
+***
+
+![](http://faculty.washington.edu/smcohen/320/platoscave.gif)
+# WEEK 1, due Sep 9: CAVE ALLEGORY
+- watch https://www.youtube.com/watch?v=UQfRdl3GTw4 // read https://en.wikipedia.org/wiki/Allegory_of_the_Cave 
+- make sure you import default assets (in Unity: Assets > Import Package > Environment)
+- construct a cave allegory using the Unity terrain tool http://docs.unity3d.com/Manual/terrain-UsingTerrains.html (note that it CANNOT make caves; you'll have to construct some of it using cubes)
+- label each part of your diagram using the Text UI tool https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-text
+- if you forgot how to use a part of Unity, see the video tutorials here http://unity3d.com/learn/tutorials/topics/interface-essentials
+- example: http://dl.dropboxusercontent.com/u/19887116/webplayer_allegory/webplayer_allegory.html
