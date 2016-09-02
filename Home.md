@@ -3,10 +3,6 @@
 - [Unity's free tutorials are actually not bad](https://unity3d.com/learn/tutorials) if you have no dev experience
 - [Catlike Coding](http://catlikecoding.com/unity/tutorials/) is probably the best free Unity tutorial site ever, and especially recommended for people with prior dev experience
 
-### TO TURN IN JOURNALS:
-- click a Journal page (see sidebar to the right) and then click "Edit" button near the top
-- add your response at the bottom, sign it with your name
-
 ### HOW TO EXPORT WEBGL AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
 1. in Unity, switch to WebGL build target, and click "Build" (if WebGL is not enabled, re-install Unity and make sure to also install the WebGL module during installation)
@@ -25,6 +21,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - watch https://www.youtube.com/watch?v=UQfRdl3GTw4 and/or read https://en.wikipedia.org/wiki/Allegory_of_the_Cave 
 - make sure you import default 3D Environment assets (in Unity: Assets > Import Package > Environment)
 - construct a cave allegory using the Unity terrain tool http://docs.unity3d.com/Manual/terrain-UsingTerrains.html (note that it CANNOT make caves; you'll have to construct some of it using cubes)
+- for the fire, create an orange Point Light and set its Shadows to Hard Shadows or Soft Shadows https://docs.unity3d.com/Manual/ShadowOverview.html
 - label each part of your diagram using the Text UI tool https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-text
 - if you forgot how to use a part of Unity, see the video tutorials here http://unity3d.com/learn/tutorials/topics/interface-essentials
 - NO CODE ALLOWED, NO PLAYER CONTROLLERS ALLOWED, just pose a single static Camera at your scene
