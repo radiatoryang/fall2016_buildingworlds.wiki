@@ -40,6 +40,9 @@ Jed Segovia
 Yizzy Wu (Tzui Wu)
 - Homework 1: https://wutzui.github.io/unity_allegoryofthecave
 
+Sofia Aronov
+- Homework 1 - Plato's Cave: https://sofiaaronov.itch.io/platos-cave-html?secret=2mYkIzFUIYEfyd6YJVlOJUT3Fnw
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
