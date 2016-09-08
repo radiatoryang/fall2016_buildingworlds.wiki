@@ -34,9 +34,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 LINK TO YOUR CAVE ALLEGORY WEBGL PLAYERS BELOW HERE
 ***
 
-Jed Segovia
-
-Homework 1: Myth of the Cave (https://jedsegovia.itch.io/platocave)
+Jed Segovia  
+- Homework 1: Myth of the Cave (https://jedsegovia.itch.io/platocave)
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
