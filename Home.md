@@ -35,7 +35,7 @@ LINK TO YOUR CAVE ALLEGORY WEBGL PLAYERS BELOW HERE
 ***
 
 Jed Segovia  
-- Homework 1: Myth of the Cave (https://jedsegovia.itch.io/platocave)
+- Homework 1: [Myth of the Cave] (https://jedsegovia.itch.io/platocave)
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
