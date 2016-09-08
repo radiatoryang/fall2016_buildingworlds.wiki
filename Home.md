@@ -1,4 +1,4 @@
-### RESOURCES:
+``### RESOURCES:
 - this [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) talks about the 3 most common things you'll be doing in Unity C# code
 - [Unity's free tutorials are actually not bad](https://unity3d.com/learn/tutorials) if you have no dev experience
 - [Catlike Coding](http://catlikecoding.com/unity/tutorials/) is probably the best free Unity tutorial site ever, and especially recommended for people with prior dev experience
@@ -35,7 +35,8 @@ LINK TO YOUR CAVE ALLEGORY WEBGL PLAYERS BELOW HERE
 ***
 
 Jed Segovia
-• Homework 1: Myth of the Cave (https://jedsegovia.itch.io/platocave)
+
+Homework 1: Myth of the Cave (https://jedsegovia.itch.io/platocave)
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
