@@ -36,6 +36,7 @@ LINK TO YOUR CAVE ALLEGORY WEBGL PLAYERS BELOW HERE
 
 Jed Segovia  
 - Homework 1: [Myth of the Cave] (https://jedsegovia.itch.io/platocave)
+
 Yizzy Wu
 - Homework 1: https://wutzui.github.io/unity_allegoryofthecave
 
