@@ -80,6 +80,8 @@ Xiaomeng Tang
 Jia Zheng
 -HW1:https://zhenj197.itch.io/hw01
 
+Jasmine Oh
+* HW1: https://jasmine88.itch.io/cave-allegory4
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
