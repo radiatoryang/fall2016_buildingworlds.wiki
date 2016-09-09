@@ -43,6 +43,8 @@ Yizzy Wu (Tzui Wu)
 Sofia Aronov
 - Homework 1 - Plato's Cave: https://sofiaaronov.itch.io/platos-cave-html?secret=2mYkIzFUIYEfyd6YJVlOJUT3Fnw
 
+Courtney 
+- Hw 1: https://courtneys.itch.io/allegory-of-the-cav?secret=fS7xbQUGvV5oMyC5QKMGMj1LR0w
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
