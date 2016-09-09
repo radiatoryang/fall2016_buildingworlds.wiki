@@ -92,6 +92,11 @@ Miyeon Kim
 Seung Whan Lee
 * HW1 : https://hann.itch.io/cavehomework
 
+Yan Hong
+* HW1 : http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/Cave_Yan/index.html
+screenshot: https://github.com/hongy935/Yan/blob/master/Screen%20Shot%202016-09-09%20at%2012.52.50%20PM.png?raw=true
+
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
