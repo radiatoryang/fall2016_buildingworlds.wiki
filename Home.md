@@ -48,6 +48,7 @@ Courtney
 
 Mina 
 - Hw1 : https://github.com/Minarafiee/BuildingWorlds-HWs
+OR : https://minarafiee.itch.io/hw1-mina
 
 Ray Hung
 - Hw1 : https://hungk901.itch.io/allegory-of-the-cave
