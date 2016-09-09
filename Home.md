@@ -1,4 +1,4 @@
-``### RESOURCES:
+### RESOURCES:
 - this [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/) talks about the 3 most common things you'll be doing in Unity C# code
 - [Unity's free tutorials are actually not bad](https://unity3d.com/learn/tutorials) if you have no dev experience
 - [Catlike Coding](http://catlikecoding.com/unity/tutorials/) is probably the best free Unity tutorial site ever, and especially recommended for people with prior dev experience
@@ -17,6 +17,36 @@
 
 ***
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
+***
+
+# week 2 homework, due 9/16
+
+### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
+	
+### model an interactive still-life of a technological art object in Maya
+
+- technology = mechanical, digital, etc.
+- why did you choose that object? what does it say about art and technology?
+- it must have interesting shape that requires ~1 hour to make... do not choose "a piece of paper"
+- using polygons (do NOT use NURBs or Surfaces, Unity doesn't understand those)
+- import it into Unity, configure the materials (e.g. if it's shiny plastic, make it shiny)... for more info, see [video tutorial here](https://unity3d.com/learn/tutorials/topics/graphics/standard-shader)
+
+### code a simple C# script for your still-life, to let the user rotate the object
+- let the user press LeftArrow / RightArrow, to turn the object clockwise / counter-clockwise... hint: use [transform.Rotate()](https://docs.unity3d.com/ScriptReference/Transform.Rotate.html)
+- let the user press UpArrow / Down Arrow, to tilt the object toward the camera / away from the camera... hint: use [transform.Rotate()](https://docs.unity3d.com/ScriptReference/Transform.Rotate.html)
+- let the user press R to reset the object's rotation to (0,0,0)... hint: use ["transform.eulerAngles = ..."](https://docs.unity3d.com/ScriptReference/Transform-eulerAngles.html)
+
+***
+add links to still-lifes below here
+***
+
+
+
+
+
+
+
+
 ***
 
 ![](http://faculty.washington.edu/smcohen/320/platoscave.gif)
