@@ -59,6 +59,9 @@ Paul Frank Mallon
 Qinzi Tan
 - Hw1: https://qinzitan.itch.io/bw-hmwk01
 
+Soomi Lee
+- Hw1: [Cave Allegory](https://suemesoomi.itch.io/caveallegorybuildingworldssoomi?secret=9owntG7KOrf5qUVf7Ljtq8oQOKk)
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
