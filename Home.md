@@ -83,6 +83,9 @@ Jia Zheng
 Jasmine Oh
 * HW1: https://jasmine88.itch.io/cave-allegory4
 
+Andrew Park
+* HW1: https://parka870.itch.io/week01-homework
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
