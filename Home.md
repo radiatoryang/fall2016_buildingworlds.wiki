@@ -49,6 +49,9 @@ Courtney
 Mina 
 - Hw1 : https://github.com/Minarafiee/BuildingWorlds-HWs
 
+Ray Hung
+- Hw1 : https://hungk901.itch.io/allegory-of-the-cave
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
