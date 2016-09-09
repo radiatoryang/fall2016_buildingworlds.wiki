@@ -87,7 +87,7 @@ Andrew Park
 * HW1: https://parka870.itch.io/week01-homework
 
 Miyeon Kim
-* HW1 : https://miyeon.itch.io/week1-homework-miyeon
+* HW1 : https://miyeon.itch.io/week1-homework
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
