@@ -45,6 +45,7 @@ Sofia Aronov
 
 Courtney 
 - Hw 1: https://courtneys.itch.io/allegory-of-the-cav?secret=fS7xbQUGvV5oMyC5QKMGMj1LR0w
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
