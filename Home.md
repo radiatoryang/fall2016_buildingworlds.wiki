@@ -63,7 +63,7 @@ Soomi Lee
 - Hw1: [Cave Allegory](https://suemesoomi.itch.io/caveallegorybuildingworldssoomi?secret=9owntG7KOrf5qUVf7Ljtq8oQOKk)
 
 Chuck
-— [Cave](https://galettedesrois.itch.io/allegory-of-the-cave?secret=vM2WIfvp8Q4ap0O1azSIsZgHic)
+* [Cave](https://galettedesrois.itch.io/allegory-of-the-cave?secret=vM2WIfvp8Q4ap0O1azSIsZgHic)
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
