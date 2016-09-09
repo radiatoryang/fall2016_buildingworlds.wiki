@@ -105,8 +105,7 @@ Jin Huang
 - Hw1: https://jin-huang.itch.io/allorgy-of-the-cave
 
 Xiaomeng Tang
-- Homework1: https://tangx035.github.io/BuildingWorlds_Homework
-
+- Homework 1: https://tangx035.github.io/BuildingWorlds_Homework
 Jia Zheng
 -HW1:https://zhenj197.itch.io/hw01
 
