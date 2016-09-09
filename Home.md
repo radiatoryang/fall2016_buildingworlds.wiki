@@ -66,7 +66,7 @@ Chuck
 * [Cave](https://galettedesrois.itch.io/allegory-of-the-cave?secret=vM2WIfvp8Q4ap0O1azSIsZgHic)
 
 Carlotta
--HW1: https://github.com/calnota/Building-Worlds-2016
+* HW1: https://github.com/calnota/Building-Worlds-2016
 
 EXAMPLE: 
 * your name (e.g. Robert Yang)
