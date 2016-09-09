@@ -55,6 +55,9 @@ Ray Hung
 Paul Frank Mallon
 * HW1 : [Plato's Cave](https://paulfrank.itch.io/platos-cave?secret=hMkZ7RYrx4bm7QsPbgD8JStpyw)
 
+Qinzi Tan
+- Hw1: https://qinzitan.itch.io/bw-hmwk01
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
