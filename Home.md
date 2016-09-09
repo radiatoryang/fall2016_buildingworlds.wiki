@@ -89,6 +89,8 @@ Andrew Park
 Miyeon Kim
 * HW1 : https://miyeon.itch.io/week1-homework
 
+Seung Whan Lee
+* HW1 : https://hann.itch.io/cavehomework
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
