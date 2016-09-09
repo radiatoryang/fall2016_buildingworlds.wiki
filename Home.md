@@ -71,6 +71,9 @@ Carlotta
 Cathy 
 * HW1: https://sunx601.itch.io/homework1-cave-cathy
 
+Jin Huang
+- Hw1: https://jin-huang.itch.io/allorgy-of-the-cave
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
