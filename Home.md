@@ -86,6 +86,9 @@ Jasmine Oh
 Andrew Park
 * HW1: https://parka870.itch.io/week01-homework
 
+Miyeon Kim
+* HW1 : https://miyeon.itch.io/week1-homework-miyeon
+
 EXAMPLE: 
 * your name (e.g. Robert Yang)
 * link to a playable WebGL thing hosted on a public web server (e.g. https://radiatoryang.itch.io/shapeshit)
