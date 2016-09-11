@@ -117,7 +117,8 @@ Andrew Park
 * HW1: https://parka870.itch.io/week01-homework
 
 Miyeon Kim
-* HW1 : https://miyeon.itch.io/week1-homework
+* HW1 : https://miyeon.itch.io/week01-homework
+
 
 Seung Whan Lee
 * HW1 : https://hann.itch.io/cavehomework
