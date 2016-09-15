@@ -42,7 +42,8 @@ add links to still-lifes below here
 Jia Zheng
 -HOMEWORK2 WALL E https://zhenj197.itch.io/jia-zheng-hw-02
 
-
+Mina Rafiee 
+Hw2 infinity cup https://minarafiee.itch.io/hw2
 
 
 
