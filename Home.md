@@ -45,6 +45,9 @@ Jia Zheng
 Mina Rafiee 
 Hw2 infinity cup https://minarafiee.itch.io/hw2
 
+Paul Frank Mallon
+[HW2 - Halo Energy Sword](https://paulfrank.itch.io/halo-energy-sword)
+
 
 
 
