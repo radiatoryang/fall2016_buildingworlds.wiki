@@ -51,6 +51,9 @@ Paul Frank Mallon
 Jed Segovia
 - Homework 2: [Mi.Mu Gloves] (https://jedsegovia.itch.io/mimu-gloves)
 
+Ray Hung
+- Hw2: [Arcade Stick] https://hungk901.itch.io/arcade-stick
+
 
 
 
