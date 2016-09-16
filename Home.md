@@ -146,7 +146,7 @@ Jia Zheng
 -HW1:https://zhenj197.itch.io/hw01
 
 Jasmine Oh
-* HW1: https://jasmine88.itch.io/cave-allegory4
+* HW1: https://jasmine88.itch.io/hw1-caveallegory
 
 Andrew Park
 * HW1: https://parka870.itch.io/week01-homework
