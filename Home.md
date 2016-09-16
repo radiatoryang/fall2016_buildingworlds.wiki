@@ -77,6 +77,9 @@ Jasmine Oh
 Yizzy Wu
 - HW2: https://wutzui.github.io/buildingWorlds_lightBulb/
 
+Miyeon Kim
+- HW2 : https://miyeon.itch.io/week2-hoverboard
+
 ***
 
 
