@@ -67,10 +67,14 @@ Jin Huang
 - HW2: https://jin-huang.itch.io/google-cardboard
 
 Soomi [HW2: Poochi(head)](https://suemesoomi.itch.io/rotating-poochi?secret=eutJkdQvqoN7rGhVMuA8OP0bd8)
-***
 
 Seung Whan Lee 
 - HW2: https://hann.itch.io/airtree-hw
+
+
+***
+
+
 
 ![](http://faculty.washington.edu/smcohen/320/platoscave.gif)
 # WEEK 1, due Sep 9: CAVE ALLEGORY
