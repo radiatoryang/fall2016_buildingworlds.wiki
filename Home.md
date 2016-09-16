@@ -66,6 +66,9 @@ https://sofiaaronov.itch.io/bw-week-3-led?secret=qlOI2AKOTxWhZ6gtLfoQucnj3s
 Jin Huang
 - HW2: https://jin-huang.itch.io/google-cardboard
 
+Cathy Sun
+-HW2: https://sunx601.itch.io/homework2
+
 Soomi [HW2: Poochi(head)](https://suemesoomi.itch.io/rotating-poochi?secret=eutJkdQvqoN7rGhVMuA8OP0bd8)
 
 Seung Whan Lee 
