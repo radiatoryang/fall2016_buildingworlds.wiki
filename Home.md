@@ -60,6 +60,8 @@ Qinzi Tan
 Carlotta Aoun
 - HW2 SPACE L///MP https://carlottaaoun.itch.io/space-lamp
 
+Sofia Aronov - week 2 - LED
+https://sofiaaronov.itch.io/bw-week-3-led?secret=qlOI2AKOTxWhZ6gtLfoQucnj3s
 
 
 ***
@@ -142,8 +144,7 @@ Yan Hong
 * HW1 : http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/Cave_Yan/index.html
 * screenshot: https://github.com/hongy935/Yan/blob/master/Screen%20Shot%202016-09-09%20at%2012.52.50%20PM.png?raw=true
 
-Sofia Aronov - week 2 - LED
-https://sofiaaronov.itch.io/bw-week-3-led?secret=qlOI2AKOTxWhZ6gtLfoQucnj3s
+
 
 
 EXAMPLE: 
