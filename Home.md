@@ -58,7 +58,7 @@ Qinzi Tan
 - HW2: [Gears] https://qinzitan.itch.io/bw-hmwk2
 
 Carlotta Aoun
--HW2 SPACE L///MP https://carlottaaoun.itch.io/space-lamp
+- HW2 SPACE L///MP https://carlottaaoun.itch.io/space-lamp
 
 
 
