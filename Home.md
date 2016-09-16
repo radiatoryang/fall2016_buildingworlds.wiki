@@ -48,6 +48,9 @@ Hw2 infinity cup https://minarafiee.itch.io/hw2
 Paul Frank Mallon
 [HW2 - Halo Energy Sword](https://paulfrank.itch.io/halo-energy-sword)
 
+Jed Segovia
+- Homework 2: [Mi.Mu Gloves] (https://jedsegovia.itch.io/mimu-gloves)
+
 
 
 
