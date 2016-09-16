@@ -63,6 +63,9 @@ Carlotta Aoun
 Sofia Aronov - week 2 - LED
 https://sofiaaronov.itch.io/bw-week-3-led?secret=qlOI2AKOTxWhZ6gtLfoQucnj3s
 
+Jin Huang
+- HW2: https://jin-huang.itch.io/google-cardboard
+
 
 ***
 
