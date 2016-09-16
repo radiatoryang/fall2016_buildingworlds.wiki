@@ -79,6 +79,8 @@ Yizzy Wu
 
 Miyeon Kim
 - HW2 : https://miyeon.itch.io/week2-hoverboard
+Xiaomeng Tang
+- HW2: https://tangx035.github.io/BuildingWorlds_Homework2/
 
 ***
 
