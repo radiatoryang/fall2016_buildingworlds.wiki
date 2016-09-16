@@ -86,6 +86,9 @@ Miyeon Kim
 Xiaomeng Tang
 - HW2: https://tangx035.github.io/BuildingWorlds_Homework2/
 
+Courtney 
+- [HW 02](https://courtneys.itch.io/week3homework?secret=MGsjxb4oWCJMHbcOUAbjvvwkc7E)
+
 ***
 
 
