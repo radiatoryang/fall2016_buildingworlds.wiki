@@ -72,7 +72,7 @@ Seung Whan Lee
 - HW2: https://hann.itch.io/airtree
 
 Jasmine Oh
-- HW2: https://jasmine88.itch.io/homework2-the-cloud
+- HW2: https://jasmine88.itch.io/hw2
 
 ***
 
