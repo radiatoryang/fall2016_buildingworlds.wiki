@@ -74,6 +74,9 @@ Seung Whan Lee
 Jasmine Oh
 - HW2: https://jasmine88.itch.io/hw2
 
+Yizzy Wu
+- HW2: https://wutzui.github.io/buildingWorlds_lightBulb/
+
 ***
 
 
