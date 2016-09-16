@@ -54,7 +54,8 @@ Jed Segovia
 Ray Hung
 - Hw2: [Arcade Stick] (https://hungk901.itch.io/arcade-stick)
 
-
+Qinzi Tan
+- HW2: [Gears] https://qinzitan.itch.io/bw-hmwk2
 
 
 
