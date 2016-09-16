@@ -69,7 +69,7 @@ Jin Huang
 Soomi [HW2: Poochi(head)](https://suemesoomi.itch.io/rotating-poochi?secret=eutJkdQvqoN7rGhVMuA8OP0bd8)
 
 Seung Whan Lee 
-- HW2: https://hann.itch.io/airtree-hw
+- HW2: https://hann.itch.io/airtree
 
 Jasmine Oh
 - HW2: https://jasmine88.itch.io/homework2-the-cloud
