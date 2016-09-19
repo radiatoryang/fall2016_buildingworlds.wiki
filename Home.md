@@ -93,7 +93,7 @@ Yan Hong
 - HW2-Robot Boy (Tim Burton): http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw2_yan_hong/index.html
 
 Andrew Park
-- HW02 https://parka870.itch.io/building-worlds-week02?secret=yLM6SPVzPRWUyhSWXBr4lM5gYsc
+- HW02 https://parka870.itch.io/buildingworlds-week02?secret=79UiU0mI14QCA12DztyR9do58
 
 Chuck Kuan
 - [algue] (https://galettedesrois.itch.io/algue?secret=gZErByzlKnQgebESiraaBDbA2M)
