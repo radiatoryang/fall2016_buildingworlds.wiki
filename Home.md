@@ -168,7 +168,7 @@ Jasmine Oh
 * HW1: https://jasmine88.itch.io/hw1-caveallegory
 
 Andrew Park
-* HW1: https://parka870.itch.io/week01-homework?secret=JE00OAVKzK7znAeVZL9i5dg8w
+* HW1: https://parka870.itch.io/buildingworlds-week01?secret=b5vgwmvXStJgFCxF9xMzaKuKZs
 
 Miyeon Kim
 * HW1 : https://miyeon.itch.io/week01-homework
