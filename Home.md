@@ -30,7 +30,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 	
 ## read "Coffeehouse Conversation" (pt. 1) by Douglas Hofstadter
 - https://github.com/radiatoryang/fall2016_buildingworlds/blob/master/coffeehouse_convo.pdf
-- can AI think? how will we know?
+- can AI think? how will we know? if an AI can seem human, then can a virtual world seem real to us? is a virtual world "real" to an AI?
 
 ***
 add links to Turing Tests below here
