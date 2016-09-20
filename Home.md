@@ -19,6 +19,28 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# week 3 homework, due 9/23
+
+### "Turing Test dance-off"
+- model a dancer in Maya ("dancer" can mean anything -- a stapler, apple, pigeon)
+- model a dance stage in Maya ("stage" can mean anything)
+- let the human dancer dance with an AI dancer (kind of like the Cube + Sphere demo we did in class) ... it's up to you whether to make them look the same or look different
+- edit your code and tune values, try to make your AI dancer seem like a human dancer... what makes behavior seem human? do you randomize lots of numbers? but sometimes it should follow a pattern? are humans random or predictable?
+- code from last week: [RandomVector.cs](https://github.com/radiatoryang/fall2016_buildingworlds/blob/master/week03/Assets/scripts/RandomVector.cs) and [MouseVector.cs](https://github.com/radiatoryang/fall2016_buildingworlds/blob/master/week03/Assets/scripts/MouseVector.cs)
+	
+## read "Coffeehouse Conversation" (pt. 1) by Douglas Hofstadter
+- https://github.com/radiatoryang/fall2016_buildingworlds/blob/master/coffeehouse_convo.pdf
+- can AI think? how will we know?
+
+***
+add links to Turing Tests below here
+***
+
+
+
+
+***
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
