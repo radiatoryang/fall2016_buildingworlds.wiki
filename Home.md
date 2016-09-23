@@ -75,7 +75,7 @@ Yizzy Wu
 - https://wutzui.github.io//buildingWorlds_dancingPumpkin/
 
 Jasmine Oh
-- https://jasmine88.itch.io/jasmineoh-turingtest-hw3
+- HW3 -  https://jasmine88.itch.io/jasmineoh-turingtest-hw3
 
 # week 2 homework, due 9/16
 
