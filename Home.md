@@ -44,7 +44,7 @@ Jia Zheng
 
 Qinzi Tan
 - HW3: [TuringDanceOff] https://qinzitan.itch.io/week3-turingtest
-***
+
 
 # week 2 homework, due 9/16
 
