@@ -50,7 +50,8 @@ Jin Huang
 - HW# Chess: King & Queen https://jin-huang.itch.io/hw3-turing-test 
 (has a big bug with WEBGL building: the mouse controlled dancer sometimes disappear, can't figure out why)
 
-
+Ray Hung
+- HW3: [Boxing Dance] (https://hungk901.itch.io/turing-test-dance-off)
 
 # week 2 homework, due 9/16
 
