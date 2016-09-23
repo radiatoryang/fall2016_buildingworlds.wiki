@@ -47,7 +47,7 @@ Qinzi Tan
 (Seems that WebGL doesn't support Audio Analyzer (AudioListener.GetSpectrumData), a significant part is missing after exporting, but works pretty well in the editor.)
 
 Jin Huang
-- HW# Chess: King & Queen https://jin-huang.itch.io/hw3-turing-test 
+- HW3 Chess: King & Queen https://jin-huang.itch.io/hw3-turing-test 
 (has a big bug with WEBGL building: the mouse controlled dancer sometimes disappear, can't figure out why)
 
 Ray Hung
