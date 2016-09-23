@@ -44,6 +44,7 @@ Jia Zheng
 
 Qinzi Tan
 - HW3: [TuringDanceOff] https://qinzitan.itch.io/week3-turingtest
+(Seems that WebGL doesn't support Audio Analyzer, a significant part is missing after exporting)
 
 Jin Huang
 - HW# Chess: King & Queen https://jin-huang.itch.io/hw3-turing-test 
