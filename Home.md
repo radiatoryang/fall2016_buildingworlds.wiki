@@ -68,6 +68,9 @@ Miyeon Kim
 Courtney 
 -Very broken HW: https://courtneys.itch.io/week3-hw?secret=TbDEy4I6fvNdYAt3w9ygkUPgGw
 
+Paul Frank Mallon
+[Turing Dance Off](https://paulfrank.itch.io/turing-dance-off)
+
 
 
 # week 2 homework, due 9/16
