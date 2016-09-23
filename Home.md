@@ -36,7 +36,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to Turing Tests below here
 ***
 
-Jed Segovia: [Tiny Dancer] (https://jedsegovia.itch.io/dancer) (Still has bugs)
+Jed Segovia
+- Homework 3: [Tiny Dancer] (https://jedsegovia.itch.io/dancer) (Still has bugs)
 
 
 ***
