@@ -72,6 +72,8 @@ Courtney
 Paul Frank Mallon
 [Turing Dance Off](https://paulfrank.itch.io/turing-dance-off)
 
+Yizzy Wu
+- https://wutzui.github.io//buildingWorlds_dancingPumpkin/
 
 
 # week 2 homework, due 9/16
@@ -235,7 +237,6 @@ Seung Whan Lee
 Yan Hong
 * HW1 : http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/Cave_Yan/index.html
 * screenshot: https://github.com/hongy935/Yan/blob/master/Screen%20Shot%202016-09-09%20at%2012.52.50%20PM.png?raw=true
-
 
 
 
