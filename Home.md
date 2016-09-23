@@ -65,6 +65,9 @@ Yan Hong
 Miyeon Kim
 - HW3: https://miyeon.itch.io/week3-turingtest
 
+Courtney 
+-Very broken HW: https://courtneys.itch.io/week3-hw?secret=TbDEy4I6fvNdYAt3w9ygkUPgGw
+
 
 
 # week 2 homework, due 9/16
