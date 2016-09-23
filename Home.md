@@ -45,6 +45,10 @@ Jia Zheng
 Qinzi Tan
 - HW3: [TuringDanceOff] https://qinzitan.itch.io/week3-turingtest
 
+Jin Huang
+- HW# Chess: King & Queen https://jin-huang.itch.io/hw3-turing-test(has a big bug with WEBGL buildment: the mouse controlled dancer will disappear, can't figure out why)
+
+
 
 # week 2 homework, due 9/16
 
