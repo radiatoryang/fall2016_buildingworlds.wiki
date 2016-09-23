@@ -56,6 +56,9 @@ Ray Hung
 Soomi Lee
 - HW3: [Dancing Sun&Moon](https://suemesoomi.itch.io/sunmoon?secret=yqfD5865LSgVbdVj3n3DZEzoPU)
 
+Chuck
+- [fruit stuff] (https://galettedesrois.itch.io/dance-off?secret=KUpkbyAFCWZkZWOwh41ouITMpQ)
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
