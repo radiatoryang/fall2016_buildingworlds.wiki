@@ -53,6 +53,9 @@ Jin Huang
 Ray Hung
 - HW3: [Boxing Dance] (https://hungk901.itch.io/turing-test-dance-off)
 
+Soomi Lee
+- HW3: [Dancing Sun&Moon](https://suemesoomi.itch.io/sunmoon?secret=yqfD5865LSgVbdVj3n3DZEzoPU)
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
