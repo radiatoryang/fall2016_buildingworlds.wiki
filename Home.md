@@ -59,6 +59,9 @@ Soomi Lee
 Chuck
 - [fruit stuff (errr gonna fix this real quick)]  
 
+Yan Hong
+- HW3: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw3_YanHong/index.html
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
