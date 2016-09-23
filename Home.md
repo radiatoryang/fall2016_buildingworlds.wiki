@@ -42,7 +42,8 @@ Jed Segovia
 Jia Zheng
 -HW3 Big Hero 6 https://zhenj197.itch.io/hw03-
 
-
+Qinzi Tan
+- HW3: [TuringDanceOff] https://qinzitan.itch.io/week3-turingtest
 ***
 
 # week 2 homework, due 9/16
