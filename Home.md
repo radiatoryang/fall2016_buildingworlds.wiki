@@ -79,6 +79,9 @@ Jasmine Oh
 Mina Rafiee
 - [hw3](https://minarafiee.itch.io/hw3-mina)
 
+Seung Whan Lee(HAN)
+- HW3 - https://hann.itch.io/dancing-pigs
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
