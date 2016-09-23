@@ -59,8 +59,7 @@ Chuck
 - [fruit stuff] (https://galettedesrois.itch.io/dance-off?secret=KUpkbyAFCWZkZWOwh41ouITMpQ)  
 
 Yan Hong
-(Start position problem of human dancer)
-- HW3: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw3_Yan_Hong/index.html
+- HW3: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw3_YanHong/index.html
 
 Miyeon Kim
 - HW3: https://miyeon.itch.io/week3-turingtest
