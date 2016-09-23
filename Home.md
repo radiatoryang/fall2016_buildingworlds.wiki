@@ -60,7 +60,7 @@ Chuck
 - [fruit stuff (errr gonna fix this real quick)]  
 
 Yan Hong
-- HW3: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw3_YanHong/index.html
+- HW3: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw3_Yan_Hong/index.html
 
 Miyeon Kim
 - HW3: https://miyeon.itch.io/week3-turingtest
