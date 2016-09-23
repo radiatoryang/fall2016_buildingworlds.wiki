@@ -62,6 +62,11 @@ Chuck
 Yan Hong
 - HW3: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/hw3_YanHong/index.html
 
+Miyeon Kim
+- HW3: https://miyeon.itch.io/week3-turingtest
+
+
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
