@@ -38,6 +38,7 @@ add links to Turing Tests below here
 
 Jed Segovia
 - Homework 3: [Tiny Dancer] (https://jedsegovia.itch.io/dancer) (Still has bugs)
+
 Jia Zheng
 -HW3 Big Hero 6 https://zhenj197.itch.io/hw03-
 
