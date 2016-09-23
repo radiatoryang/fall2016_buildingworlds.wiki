@@ -57,7 +57,7 @@ Soomi Lee
 - HW3: [Dancing Sun&Moon](https://suemesoomi.itch.io/sunmoon?secret=yqfD5865LSgVbdVj3n3DZEzoPU)
 
 Chuck
-- [fruit stuff (errr gonna fix this real quick)]  
+- [fruit stuff] (https://galettedesrois.itch.io/dance-off?secret=KUpkbyAFCWZkZWOwh41ouITMpQ)  
 
 Yan Hong
 (Start position problem of human dancer)
