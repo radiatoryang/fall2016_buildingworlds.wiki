@@ -19,6 +19,31 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# week 4 homework, due 9/30
+
+### make a Rube Goldberg machine
+- 6 "phases" (20 dominos = 1 phase)
+- no default "Unity light-gray" color allowed... try different colors!
+- Terrain tool is BANNED
+- model out 3+ shapes in Maya and physically-simulate them (funnel? ramp? tunnel? half-pipe?)... don't forget the restrictions on using a mesh collider https://docs.unity3d.com/Manual/class-MeshCollider.html
+- add school-appropriate music if you like (but Ok GO is banned)
+- your choice of camera: static camera (camera zoomed out, sees all, doesn't move)... or code-camera (use code to move a camera)... or physics-camera (parent the camera to a cube that slides around)
+
+### read Coffeehouse Conversations pt. 2 https://github.com/radiatoryang/fall2016_buildingworlds/blob/master/coffeehouse_convo2.pdf
+- includes a story about talking with a military-grade Turing Test chat AI!
+- remember you can click on the "Download" button to save the PDF to your computer
+
+***
+add links to goldberg machines below here
+***
+
+
+    
+
+      
+       
+
+
 # week 3 homework, due 9/23
 
 ### "Turing Test dance-off"
