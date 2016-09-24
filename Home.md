@@ -85,6 +85,9 @@ Seung Whan Lee(HAN)
 Carlotta Aoun
 - HW3 --> https://carlottaaoun.itch.io/dance-off-turing 
 
+Xiaomeng Tang
+- https://tangx035.itch.io/buildingworlds-hw3
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
