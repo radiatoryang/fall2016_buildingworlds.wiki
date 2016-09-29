@@ -235,7 +235,7 @@ Ray Hung
 - Hw1 : https://hungk901.itch.io/allegory-of-the-cave
 
 Paul Frank Mallon
-* HW1 : [Plato's Cave](https://paulfrank.itch.io/platos-cave?secret=hMkZ7RYrx4bm7QsPbgD8JStpyw)
+[Plato's Cave](https://paulfrank.itch.io/platos-cave?secret=hMkZ7RYrx4bm7QsPbgD8JStpyw)
 
 Qinzi Tan
 - Hw1: https://qinzitan.itch.io/bw-hmwk01
