@@ -93,7 +93,7 @@ Courtney
 -Very broken HW: https://courtneys.itch.io/week3-hw?secret=TbDEy4I6fvNdYAt3w9ygkUPgGw
 
 Paul Frank Mallon
-[Turing Dance Off](https://paulfrank.itch.io/turing-dance-off)
+[Turing Dance Off](https://paulfrank.itch.io/turing-dance-off?secret=WQDLEaBsGr7Gcrsbt4xxF5PY)
 
 Yizzy Wu
 - https://wutzui.github.io//buildingWorlds_dancingPumpkin/
