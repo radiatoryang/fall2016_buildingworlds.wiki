@@ -68,7 +68,6 @@ add links to goldberg machines below here
 Jed Segovia
 - [Free Fallin'] (https://jedsegovia.itch.io/free-fallin)
 
-
 Qinzi Tan
 - [Rube Goldberg Machine] (https://qinzitan.itch.io/rubegoldbergmachine)
 (BGM from Kirby's Dream Land)
@@ -119,6 +118,9 @@ MINA
 
 Chuck
 [rubey] (https://galettedesrois.itch.io/ruby?secret=qNYu0Wu9NdW9YJYi2CibIF8RtE)
+
+Miyeon Kim
+- [Playground] (https://miyeon.itch.io/week04-rubegoldberg)
 
 # week 3 homework, due 9/23
 
