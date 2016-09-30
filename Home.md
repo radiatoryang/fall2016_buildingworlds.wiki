@@ -78,6 +78,9 @@ Soomi: [Rube Goldberg](https://suemesoomi.itch.io/rubegoldberg-rebelgirl-bikinik
 Yizzy Wu
 - HW4: https://wutzui.github.io/goldberg_machine/
 
+Yan Hong
+-HW4 Love Machine: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/HW4_YanHong/index.html
+
 
 # week 3 homework, due 9/23
 
