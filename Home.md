@@ -81,6 +81,9 @@ Yizzy Wu
 Yan Hong
 -HW4-Love Machine-: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/HW4_YanHong/index.html
 
+Jasmine Oh
+-Slapping Donald Trump
+https://jasmine88.itch.io/rubegoldberg
 
 # week 3 homework, due 9/23
 
