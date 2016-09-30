@@ -45,10 +45,6 @@ Qinzi Tan
 - [Rube Goldberg Machine] (https://qinzitan.itch.io/rubegoldbergmachine)
 (BGM from Kirby's Dream Land)
 
-Jia Zheng
--HW 4 Rube Goldberg 
-https://zhenj197.itch.io/hw4-
-
 Carlotta Aoun
 - Rube Goldberg in Space
 https://carlottaaoun.itch.io/rube-goldberg-machine
@@ -71,6 +67,11 @@ Courtney:
 Sofia:
 
 https://sofiaaronov.itch.io/rub-goldberg-machine-week-4?secret=DBa6PrE8UUeEB3vH33VqDDLxvc
+
+
+Jia Zheng
+-HW 4 Rube Goldberg 
+https://zhenj197.itch.io/hw4-
 
       
        
