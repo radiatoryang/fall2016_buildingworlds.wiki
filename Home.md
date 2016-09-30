@@ -19,6 +19,34 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# weeks 5-7, MIDTERM PROJECT
+
+## make a small toy inspired by a work of art 
+- inspiration: Windosill http://windosill.com/, Botanicula http://botanicula.net/
+- "work of art" = painting, drawing, film, sculpture, performance, dance, theater...
+- make at least 1 thing in Maya, ideally the most important thing(s)
+- it must be interactive using keyboard and/or mouse, HAVE *MEANINGFUL* INTERACTION, MAKE IT PLAYFUL / EXPRESSIVE
+- the amount of "physics" is up to you, but by now, we've learned a lot of ways of hooking into physics
+- it's OK if you share this with an assignment for another course, just meet my requirements and tell the other teacher if you do!!!
+
+## Oct 7, Oct 14: workshop days
+- kind of like office hours for Mikei... show-up, work a little, get feedback from classmates and Mikei... and then feel free to leave early so that you can set Mikei free early too
+- during this 2 week period, you must upload at least *ONE* WebGL prototype, and e-mail me for feedback!!!
+- e-mail: (1) link to WebGL player, (2) any technical problems you need help with, (3) any questions about the design or UX that you'd like feedback on... for best results, also upload your project to a GitHub repo, if you know how to do that
+
+## Oct 21: in-class presentation
+- last in-class work session, last minute help, fix and finish bugs
+- go up to the front and briefly present your project; tell us what went right and what went wrong, why you chose this piece of art, and the intended experience goals (no powerpoint; just demo it and talk)
+
+## Oct 24: deliverable due (after the weekend, to give you a bit of extra time if you need it)
+- link to a single webpage, which should have:
+- a publicly accessible WebGL build (or Windows + OSX executables) 
+- 2 paragraph description: (1) description of the project, its relation to the original work of art, and the intended experience goal... (2) your process, technical challenges, design challenges, how you solved (or didn't solve) these problems
+
+***
+weeks 5-7: e-mail robert a link (see above) to get feedback
+***
+
 # week 4 homework, due 9/30
 
 ### make a Rube Goldberg machine
