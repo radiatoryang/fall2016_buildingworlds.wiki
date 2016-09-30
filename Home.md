@@ -75,7 +75,8 @@ https://zhenj197.itch.io/hw4-
 
 Soomi: [Rube Goldberg](https://suemesoomi.itch.io/rubegoldberg-rebelgirl-bikinikill?secret=6dDXQOdw3vqDcBAVAvU9TdxTpCU) (Music: Rebel Girl, Bikini Kill) 
       
-       
+Yizzy Wu
+- HW4: https://wutzui.github.io/goldberg_machine/
 
 
 # week 3 homework, due 9/23
