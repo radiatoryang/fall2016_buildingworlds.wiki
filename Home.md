@@ -59,6 +59,8 @@ Paul Frank Mallon
 Jin Huang
 - HW 4: https://jin-huang.itch.io/hw4rube-goldberg-machine
 
+Cathy Sun
+- HW 4: https://sunx601.itch.io/homework4
 
     
 
