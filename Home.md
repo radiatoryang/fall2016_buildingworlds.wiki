@@ -89,6 +89,9 @@ https://jasmine88.itch.io/rubegoldberg
 MINA
  nothing but pain- no cloth https://minarafiee.itch.io/hw4
 
+Chuck
+[rubey] (https://galettedesrois.itch.io/ruby?secret=qNYu0Wu9NdW9YJYi2CibIF8RtE)
+
 # week 3 homework, due 9/23
 
 ### "Turing Test dance-off"
