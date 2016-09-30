@@ -51,7 +51,7 @@ https://carlottaaoun.itch.io/rube-goldberg-machine
 
 Paul Frank Mallon
 [Rube Goldberg Machine](https://paulfrank.itch.io/bustre-combine)
-      ->[Here's the whole project on github](https://github.com/PFranklinM/Rube-Goldberg-Machine)
+-Here's the whole project on github: https://github.com/PFranklinM/Rube-Goldberg-Machine
 
 Jin Huang
 - HW 4: https://jin-huang.itch.io/hw4rube-goldberg-machine
