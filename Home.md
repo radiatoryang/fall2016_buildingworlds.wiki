@@ -41,6 +41,10 @@ Jed Segovia
 - [Free Fallin'] (https://jedsegovia.itch.io/free-fallin)
 
 
+Qinzi Tan
+- [Rube Goldberg Machine] (https://qinzitan.itch.io/rubegoldbergmachine)
+
+
     
 
       
