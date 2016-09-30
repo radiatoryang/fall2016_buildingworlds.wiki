@@ -62,7 +62,8 @@ Jin Huang
 Cathy Sun
 - HW 4: https://sunx601.itch.io/homework4
 
-    
+Ray Hung
+- HW 4: [Colorful Rube Goldberg](https://hungk901.itch.io/rude-goldberg-machine)    
 
       
        
