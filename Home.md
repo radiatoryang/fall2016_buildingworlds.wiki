@@ -110,8 +110,8 @@ Yan Hong
 -HW4-Love Machine-: http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/HW4_YanHong/index.html
 
 Jasmine Oh
-https://jasmine88.itch.io/rubegoldberg
-Screen recorded video - https://youtu.be/mUj0yIuG2To
+* https://jasmine88.itch.io/rubegoldberg
+* Screen recorded video - https://youtu.be/mUj0yIuG2To
 
 MINA
  nothing but pain- no cloth https://minarafiee.itch.io/hw4
