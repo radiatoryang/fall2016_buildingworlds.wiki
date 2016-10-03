@@ -201,6 +201,9 @@ Xiaomeng Tang
 Xiaoyin Sun
 - HW3: https://sunx601.itch.io/hw3-ai-dance-off
 
+Andrew Park
+-HW3: https://parka870.itch.io/buildingworlds-week03
+
 # week 2 homework, due 9/16
 
 ### finish watching Ways of Seeing ep 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
