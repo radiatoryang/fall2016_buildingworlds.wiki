@@ -126,6 +126,9 @@ Xiaomeng Tang
 
 - https://tangx035.github.io/BW_Homework4/
 
+Seung Whan Lee
+HW4 - https://hann.itch.io/rube-goldberg
+
 # week 3 homework, due 9/23
 
 ### "Turing Test dance-off"
