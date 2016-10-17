@@ -34,8 +34,6 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - during this 2 week period, you must upload at least *ONE* WebGL prototype, and e-mail me for feedback!!!
 - e-mail: (1) link to WebGL player, (2) any technical problems you need help with, (3) any questions about the design or UX that you'd like feedback on... for best results, also upload your project to a GitHub repo, if you know how to do that
 
-chuck: I still don't have anything really solid in unity yet, but I will link my [repo] (https://github.com/galettedesrois/pot-of-mussels)
-
 ## Oct 21: in-class presentation
 - last in-class work session, last minute help, fix and finish bugs
 - go up to the front and briefly present your project; tell us what went right and what went wrong, why you chose this piece of art, and the intended experience goals (no powerpoint; just demo it and talk)
