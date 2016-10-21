@@ -19,6 +19,9 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+Jia Zheng 
+https://zhenj197.itch.io/up-mid-term-of-building-world-
+
 # weeks 5-7, MIDTERM PROJECT
 
 ## make a small toy inspired by a work of art 
