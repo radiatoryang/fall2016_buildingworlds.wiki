@@ -19,8 +19,6 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
-Jia Zheng 
-https://zhenj197.itch.io/up-mid-term-of-building-world-
 
 # weeks 5-7, MIDTERM PROJECT
 
