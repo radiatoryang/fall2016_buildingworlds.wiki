@@ -25,6 +25,10 @@ Midterm, Jed Segovia: [Guernica by Pablo Picasso] (https://jedsegovia.itch.io/gu
 Carlotta Aoun: [[[CallMeLobster]]] https://carlottaaoun.itch.io/call-me-lobster
 - Write-up to follow
 
+Paul Frank Mallon
+[Toy Story Claw Machine](https://paulfrank.itch.io/toy-story-claw-machine?secret=qpStKyM4QWu7NDpabnOrCLDfM8)
+(Seems to work ok in Safari and Firefox after a bit of a wait but not in Chrome)
+
 
 # weeks 5-7, MIDTERM PROJECT
 
