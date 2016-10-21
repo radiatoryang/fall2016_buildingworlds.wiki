@@ -40,6 +40,10 @@ Jasmine Oh
 Midterm: "Melting Clock" by Salvador Dali
 https://jasmine88.itch.io/midterm-meltingclock
 
+Yizzy Wu
+Midterm: "When the Moon Forget." by Jimmy Liao
+https://wutzui.github.io/jimmy_moon/
+
 # weeks 5-7, MIDTERM PROJECT
 
 ## make a small toy inspired by a work of art 
