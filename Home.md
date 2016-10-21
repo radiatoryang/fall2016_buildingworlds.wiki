@@ -29,7 +29,7 @@ Paul Frank Mallon
 [Toy Story Claw Machine](https://paulfrank.itch.io/toy-story-claw-machine?secret=qpStKyM4QWu7NDpabnOrCLDfM8)
 (Takes a while to load because of 30+ custom meshes)
 
-Andrew Park
+Andrew Park:
 A tent (Midterm) https://parka870.itch.io/buildingworlds-midterm
 
 
