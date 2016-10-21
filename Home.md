@@ -44,6 +44,10 @@ Yizzy Wu
 Midterm: "When the Moon Forget." by Jimmy Liao
 https://wutzui.github.io/jimmy_moon/
 
+
+Jia Zheng Movie “UP"
+https://zhenj197.itch.io/up-mid-term-of-building-world-
+
 # weeks 5-7, MIDTERM PROJECT
 
 ## make a small toy inspired by a work of art 
