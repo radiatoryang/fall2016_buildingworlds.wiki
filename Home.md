@@ -27,7 +27,7 @@ Carlotta Aoun: [[[CallMeLobster]]] https://carlottaaoun.itch.io/call-me-lobster
 
 Paul Frank Mallon
 [Toy Story Claw Machine](https://paulfrank.itch.io/toy-story-claw-machine?secret=qpStKyM4QWu7NDpabnOrCLDfM8)
-(Seems to work ok in Safari and Firefox after a bit of a wait but not in Chrome)
+(Takes a while to load because of 30+ custom meshes)
 
 
 # weeks 5-7, MIDTERM PROJECT
