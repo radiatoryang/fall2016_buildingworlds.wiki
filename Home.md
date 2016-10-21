@@ -19,19 +19,6 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
-# week 8, midterm deliverable due Oct 24
-link to a single webpage, which should have:
-- a publicly accessible WebGL build (or Windows + OSX executables)
-- 2 paragraph description: (1) description of the project, its relation to the original work of art, and the intended experience goal... (2) your process, technical challenges, design challenges, how you solved (or didn't solve) these problems
-
-***
-add links below here
-***
-
-
-
-***
-***
 
 Midterm, Jed Segovia: [Guernica by Pablo Picasso] (https://jedsegovia.itch.io/guernica)
 
