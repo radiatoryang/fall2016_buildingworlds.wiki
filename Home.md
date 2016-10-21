@@ -32,6 +32,11 @@ Paul Frank Mallon
 Andrew Park:
 A tent (Midterm) https://parka870.itch.io/buildingworlds-midterm
 
+Yan Hong
+[La lunette d'approche by René Magritte]
+http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/midterm_telescope/index.html
+
+
 
 # weeks 5-7, MIDTERM PROJECT
 
