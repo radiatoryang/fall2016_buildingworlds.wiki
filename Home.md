@@ -19,6 +19,9 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+Midterm, Jed Segovia: [Guernica by Pablo Picasso] (https://jedsegovia.itch.io/guernica)
+- Write-up to follow
+
 
 # weeks 5-7, MIDTERM PROJECT
 
