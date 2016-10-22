@@ -28,6 +28,10 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - a publicly accessible WebGL build (or Windows + OSX executables if WebGL doesn't work for you)
 - 2 paragraph description: (1) description of the project, its relation to the original work of art, and the intended experience goal... (2) your process, technical challenges, design challenges, how you solved (or didn't solve) these problems
 
+***
+add midterm links below here
+***
+
 Midterm, Jed Segovia: [Guernica by Pablo Picasso] (https://jedsegovia.itch.io/guernica)
 
 Carlotta Aoun: [[[CallMeLobster]]] https://carlottaaoun.itch.io/call-me-lobster
@@ -61,6 +65,11 @@ https://courtneys.itch.io/andrew-?secret=LDcRd9tHcGGd2Y9rAv0HBp30Jvs
 
 Cathy Sun: V for Vendetta 
 https://sunx601.itch.io/midterm-v-for-vendetta
+
+
+
+***
+***
 
 # weeks 5-7, MIDTERM PROJECT
 
