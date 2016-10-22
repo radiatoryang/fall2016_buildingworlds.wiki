@@ -19,6 +19,14 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 8 HOMEWORK, due Oct 28
+- finish your midterm deliverable and turn it in; presentations are canceled, we'll jump straight into new material next week instead
+- read 10PRINT ch. 10 + 25 (Introduction + Ports to Other Platforms)... PDF is free here: http://10print.org/
+- RSVP for Robert's party next week (totally optional; no extra credit) http://gamecenter.nyu.edu/event/2016-no-quarter-exhibition/
+
+## midterm deliverable: link to a single webpage, which should have...
+- a publicly accessible WebGL build (or Windows + OSX executables if WebGL doesn't work for you)
+- 2 paragraph description: (1) description of the project, its relation to the original work of art, and the intended experience goal... (2) your process, technical challenges, design challenges, how you solved (or didn't solve) these problems
 
 Midterm, Jed Segovia: [Guernica by Pablo Picasso] (https://jedsegovia.itch.io/guernica)
 
