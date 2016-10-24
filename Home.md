@@ -66,7 +66,7 @@ https://courtneys.itch.io/andrew-?secret=LDcRd9tHcGGd2Y9rAv0HBp30Jvs
 Cathy Sun: V for Vendetta 
 https://sunx601.itch.io/midterm-v-for-vendetta
 
-Ray Hung: [Bowling The Scream](https://hungk901.itch.io/bowling-the-scream)
+Ray Hung: [Bowling The Scream](https://hungk901.itch.io/bowling-the-scream) Inspired by "The Scream" by Edvard Munch
 
 
 ***
