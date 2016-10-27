@@ -46,7 +46,7 @@ A tent (Midterm) https://parka870.itch.io/buildingworlds-midterm
 
 Yan Hong:
 [Inspiration: La lunette d'approche (The Looking Glass) by René Magritte]
-http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/midterm_telescope/index.html
+http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/Midterm_Yan/index.html
 
 Jasmine Oh
 Midterm: "Melting Clock" by Salvador Dali
