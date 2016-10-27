@@ -32,6 +32,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add midterm links below here
 ***
 
+-Sofia Aronov Midterm: "Another Situation", inspired by Magritte's "Gualconda": https://sofiaaronov.itch.io/another-situation?secret=9ZFDbu6RH0OjfS2FX6J972hIs
+
 Midterm, Jed Segovia: [Guernica by Pablo Picasso] (https://jedsegovia.itch.io/guernica)
 
 Carlotta Aoun: [[[CallMeLobster]]] https://carlottaaoun.itch.io/call-me-lobster
