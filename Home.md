@@ -79,6 +79,8 @@ https://jin-huang.itch.io/buildingworlds-midterm-demo1
 
 Soomi Lee [Interactive Warhol](https://suemesoomi.itch.io/interactive-warhol?secret=pygFkV8guS2pPRzt8FbGhsNsaA) Inspired by Andy Warhol's Campbell's Soup Cans [play video](https://vimeo.com/189315238)
 
+ Mina Rafiee: destructive eye-- https://minarafiee.itch.io/midtermminafinal
+
 Seung whan Lee: Cubism & Pixelated. https://hann.itch.io/midterm
 
 ***
