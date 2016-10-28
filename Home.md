@@ -64,6 +64,8 @@ https://zhenj197.itch.io/up-mid-term-of-building-world-
 
 Courtney: Andrew Calder sculpture
 https://courtneys.itch.io/andrew-?secret=LDcRd9tHcGGd2Y9rAv0HBp30Jvs
+updated one: 
+https://courtneys.itch.io/midtermpart2
 
 Cathy Sun: V for Vendetta 
 https://sunx601.itch.io/midterm-v-for-vendetta
