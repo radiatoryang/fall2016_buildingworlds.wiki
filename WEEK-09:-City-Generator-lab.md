@@ -72,9 +72,13 @@ if ["stepCount" is greater than or equal to 15]
 
 ***
 
-# art / usability pass
-* OPTIONAL: replace your placeholder model with something more detailed from Maya
-* change all the default Unity colors, do NOT use default skybox and default Unity gray
+# art pass
+* model 2 buildings in Maya; add random chance to Instantiate buildingA or buildingB (remember to move Pivot Point to the bottom of the building model)
+* change all the default Unity colors, do NOT use default skybox and default Unity gray!
+
+***
+
+# usability pass
 * add a Text UI element to name your randomized city: for example, "New Robert City"
 * add code to let us press [R] to regenerate a new city...
 
