@@ -52,7 +52,8 @@ http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/midter
 
 Jasmine Oh
 Midterm: "Melting Clock" by Salvador Dali
-https://jasmine88.itch.io/midterm-meltingclock
+(The project description is also on the following link)
+https://jasmine88.itch.io/melting-watch
 
 Yizzy Wu
 Midterm: "When the Moon Forget." by Jimmy Liao [README](https://github.com/wutzui/jimmy_moon/blob/master/README.md)
