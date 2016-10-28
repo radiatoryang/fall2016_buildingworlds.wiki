@@ -27,6 +27,12 @@ create a Sphere
 
 translate the following pseudocode into C#, and put it on the sphere:
 
+HINTS:
+* [current position] = "transform.position"
+* [current forward] = "transform.forward"
+* [current right direction] = "transform.right"
+* [current rotation] = "transform.rotation"
+
 <pre>
 Streetmaker.cs:
 
