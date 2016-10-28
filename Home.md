@@ -19,6 +19,19 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 9 HOMEWORK, due Nov 4
+- finish City Generator lab https://github.com/radiatoryang/fall2016_buildingworlds/wiki/WEEK-09:-City-Generator-lab
+
+***
+add links to City WebGL players below here
+***
+
+
+
+
+***
+***
+
 # WEEK 8 HOMEWORK, due Oct 28
 - finish your midterm deliverable and turn it in; presentations are canceled, we'll jump straight into new material next week instead
 - read 10PRINT ch. 10 + 25 (Introduction + Ports to Other Platforms)... PDF is free here: http://10print.org/
