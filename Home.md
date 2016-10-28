@@ -70,7 +70,7 @@ https://sunx601.itch.io/midterm-v-for-vendetta
 
 Ray Hung: [Bowling The Scream](https://hungk901.itch.io/bowling-the-scream) Inspired by "The Scream" by Edvard Munch
 
-Jin Huang: pumpkin in the mirror room (Inspired by Yayoi Kusama)
+Jin Huang: pumpkins in the mirror room (Inspired by Yayoi Kusama)
 https://jin-huang.itch.io/buildingworlds-midterm-demo1
 
 ***
