@@ -31,6 +31,7 @@ HINTS:
 * [current position] = "transform.position"
 * [current forward] = "transform.forward"
 * [current right direction] = "transform.right"
+* [current left direction] = ??? (HINT: something to do with current right direction...)
 * [current rotation] = "transform.rotation"
 
 <pre>
