@@ -95,7 +95,9 @@ if ["stepCount" is greater than or equal to 15]
 SimpleRestart.cs
 
 UPDATE
-// IMPORTANT: in Unity editor, make sure you go to Window > Lighting, and uncheck the "Auto" checkbox at the bottom, or else your world will suddenly become dark each time you restart
+// IMPORTANT: in Unity editor, make sure you go to Window > Lighting, and uncheck the "Auto" checkbox at the bottom, or 
+else your world will suddenly become dark each time you restart
+// IMPORTANT: when you uncheck the "Auto" checkbox, that tells Unity not to automatically rebake lighting; you must manually click "Build Lighting" button yourself now
 if user presses R on keyboard
 	then load current scene again (hint: use Application.LoadLevel() and Application.loadedLevel !!!)
 </pre>
