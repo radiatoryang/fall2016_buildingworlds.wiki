@@ -1,5 +1,7 @@
 ### lab summary
 
+### example: https://radiatoryang.itch.io/city-generator-demo?secret=ETjkgbxWFk0qpGpBwGjvByIKnU
+
 You will build a "city generator".
 
 * A "City" will be made of "Streets"
