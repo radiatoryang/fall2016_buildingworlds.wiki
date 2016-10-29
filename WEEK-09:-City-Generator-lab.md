@@ -72,21 +72,23 @@ if ["stepCount" is greater than or equal to 15]
 ***
 
 # tune the prototype
-* randomize the maximum amount of steps allowed (replace the "10" near the end of the Update with a var you randomize in Start)
+* randomize the maximum amount of steps allowed (replace the "greater than 15" at end of pseudocode with: a variable you declare at the top, and then randomize that variable in in Start)
 * tune the probability of creating more StreetMakers... what is too low, what is too high?
 * randomize at least one aspect or variable?
-* OPTIONAL: add a random chance to make 45 degree diagonal intersections instead of 90 degree intersections
+* OPTIONAL: add a random chance to make 45 degree diagonal intersections instead of 90 degree intersections... how would you do that?
 
 ***
 
 # art pass
-* model 2 buildings in Maya; add random chance to Instantiate buildingA or buildingB (remember to move Pivot Point to the bottom of the building model)
-* change all the default Unity colors, do NOT use default skybox and default Unity gray!
+* CAMERA ANGLE: move the camera view into the sky, and point it downwards, so we can look down on your whole city
+* BUILDINGS: model 2 buildings in Maya; add random chance to Instantiate buildingA or buildingB (remember to move Pivot Point to the bottom of the building model)
+* COLORS / TEXTURE: change all the default Unity colors, do NOT use default skybox and default Unity gray!
 
 ***
 
 # usability pass
 * add a Text UI element to name your randomized city: for example, "New Robert City"
+* add a Text UI element that tells us we can press [R] to generate a new city
 * add code to let us press [R] to regenerate a new city...
 
 <pre>
@@ -96,5 +98,3 @@ UPDATE
 if user presses R on keyboard
 	then load current scene again (hint: use Application.LoadLevel() and Application.loadedLevel !!!)
 </pre>
-
-* add a TextUI element that tells us we can press [R] to generate a new city
