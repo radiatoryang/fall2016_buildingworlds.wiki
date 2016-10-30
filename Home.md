@@ -95,6 +95,8 @@ Soomi Lee [Interactive Warhol](https://suemesoomi.itch.io/interactive-warhol?sec
 
 Seung whan Lee: Cubism & Pixelated. https://hann.itch.io/midterm
 
+Qinzi Tan: [No Escape] (https://qinzitan.itch.io/no-escape) inspired by "CAMERAS" by SpY
+
 ***
 ***
 
