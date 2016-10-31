@@ -97,6 +97,8 @@ Seung whan Lee: Cubism & Pixelated. https://hann.itch.io/midterm
 
 Qinzi Tan: [No Escape] (https://qinzitan.itch.io/no-escape) inspired by "CAMERAS" by SpY
 
+chuck: sorry i forgot to post mine. [Scene of Mussels](https://galettedesrois.itch.io/a-unity-of-mussels?secret=BfwLIwlARFJO0beVG7euMJln6k) inspired by broodthaers' Pot of Mussels. i also notice that i messed up my export options for this scene.
+
 ***
 ***
 
