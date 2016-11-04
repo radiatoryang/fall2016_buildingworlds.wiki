@@ -38,6 +38,8 @@ Jin Huang - https://jin-huang.itch.io/city-generator
 Jasmine Oh - https://jasmine88.itch.io/city-generator-1
 
 Yizzy Wu - https://wutzui.github.io/Unity_Generate_City/index.html
+
+Soomi Lee: [concrete jungle](https://suemesoomi.itch.io/soomi-city-maker?secret=9cIOalqqOBq2D3ITGzXHWSLPXU)
 ***
 
 
