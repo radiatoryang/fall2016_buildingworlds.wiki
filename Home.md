@@ -19,6 +19,25 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# FINAL PROJECT: "make a world"
+
+## NEXT WEEK (due November 11)
+- sketch / prototype / write something, be able to explain your idea / concept, convince Robert that it is a good idea
+
+### my requirements
+- connect it to at least 1 in-class reading
+- interactive (mouse, keyboard is preferred... arduino is OK if you REALLY )
+- 3D (make at least one thing in Maya)
+
+### possibilities
+- you can continue / expand on your midterm
+- you can share with other classes (but TELL all classes! get consent!)
+- group collaboration is OK
+
+
+***
+***
+
 # WEEK 9 HOMEWORK, due Nov 4
 - finish City Generator lab https://github.com/radiatoryang/fall2016_buildingworlds/wiki/WEEK-09:-City-Generator-lab
 
