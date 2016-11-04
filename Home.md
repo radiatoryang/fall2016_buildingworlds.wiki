@@ -24,6 +24,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ***
 add links to City WebGL players below here
+
+Qinzi Tan - City Generator: https://qinzitan.itch.io/citygenerator
 ***
 
 
