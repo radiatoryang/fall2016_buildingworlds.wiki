@@ -26,6 +26,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to City WebGL players below here
 
 Qinzi Tan - City Generator: https://qinzitan.itch.io/citygenerator
+
+Paul Frank Mallon - [New Frankenburgh](https://paulfrank.itch.io/new-frankenburgh?secret=T9MtaZJ1WzKxQr7QE0FQKVORLQw)
 ***
 
 
