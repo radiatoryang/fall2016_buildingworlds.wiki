@@ -33,7 +33,7 @@ Ray Hung - [City Generator](https://hungk901.itch.io/city-generator)
 
 chuck - [mold](https://galettedesrois.itch.io/bad-mold?secret=GIIXxLROfOmPGmxixo67XFm5lk)
 
-Jin Huang - [city generator]https://jin-huang.itch.io/city-generator 
+Jin Huang - https://jin-huang.itch.io/city-generator 
 ***
 
 
