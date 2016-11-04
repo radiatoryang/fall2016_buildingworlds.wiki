@@ -136,6 +136,9 @@ chuck: sorry i forgot to post mine. [Scene of Mussels](https://galettedesrois.it
 
 Xiaomeng Tang: Surrealistic art piece "Green bottles made as tree" by Belo Horizonte https://tangx035.github.io/BW_Midterm/
 
+Miyeon Kim : Kandinsky - Synesthesia -- https://miyeon.itch.io/midterm-kandinsky
+
+
 ***
 ***
 
