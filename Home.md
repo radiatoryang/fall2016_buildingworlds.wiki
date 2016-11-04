@@ -36,6 +36,8 @@ chuck - [mold](https://galettedesrois.itch.io/bad-mold?secret=GIIXxLROfOmPGmxixo
 Jin Huang - https://jin-huang.itch.io/city-generator 
 
 Jasmine Oh - https://jasmine88.itch.io/city-generator-1
+
+Yizzy Wu - https://wutzui.github.io/Unity_Generate_City/index.html
 ***
 
 
