@@ -62,6 +62,8 @@ Soomi Lee: [concrete jungle](https://suemesoomi.itch.io/soomi-city-maker?secret=
 
 Miyeon Kim- https://miyeon.itch.io/instantiate
 
+Yan Hong - http://htmlpreview.github.io/?https://github.com/hongy935/Yan/blob/master/City_Generator_YanHong/index.html
+
 ***
 
 
