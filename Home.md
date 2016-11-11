@@ -73,6 +73,10 @@ Carlotta - https://carlottaaoun.itch.io/tidelanders
 Jed Segovia - [Biopolis](https://jedsegovia.itch.io/biopolis)
 
 Cathy Sun - https://sunx601.itch.io/building-world
+
+Seung whan Lee = https://hann.itch.io/buildinggeneration
+
+
 ***
 
 
