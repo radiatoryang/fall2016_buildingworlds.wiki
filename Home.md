@@ -69,6 +69,8 @@ Courtney- https://courtneys.itch.io/procedural-city?secret=SaLzcCsR4vHsbZBeYfNO0
 Xiaomeng Tang - https://tangx035.github.io/BW_GeneratorCity/
 
 Carlotta - https://carlottaaoun.itch.io/tidelanders
+
+Jed Segovia - [Biopolis](https://jedsegovia.itch.io/biopolis)
 ***
 
 
