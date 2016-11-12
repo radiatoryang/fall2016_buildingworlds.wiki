@@ -81,6 +81,8 @@ Seung whan Lee = https://hann.itch.io/buildinggeneration
 
 Andrew Park https://parka870.itch.io/buildingworlds-week09
 
+Sofia Aronov - https://sofiaaronov.itch.io/generative-city
+
 
 ***
 
