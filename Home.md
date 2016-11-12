@@ -21,7 +21,10 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # FINAL PROJECT: "make a world"
 
-## NEXT WEEK (due November 11)
+# WEEK 11-15 HOMEWORK
+- iterate on your final project
+
+## WEEK 10 homework (due November 11)
 - sketch / prototype / write something, be able to explain your idea / concept, convince Robert that it is a good idea
 
 ### my requirements
