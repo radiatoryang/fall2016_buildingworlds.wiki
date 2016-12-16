@@ -21,28 +21,22 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 # FINAL PROJECT: "make a world"
 
-# WEEK 11-15 HOMEWORK
-- iterate on your final project
-
-NEXT WEEK, Dec 9:
-- intro to shaders
-- class-wide playtest
-
-NEXT NEXT WEEK, Dec 16: LAST WEEK OF CLASS
-- bring some snacks or school-appropriate beverages to share??
-- one last playtest
-- last day of class
-
-FINAL DELIVERABLES DUE Dec 19
+# FINAL DELIVERABLES DUE Dec 19
 (you have the weekend after the last day of class to make final fixes and touches)
 
-submit one publicly accessible webpage with: 
+submit one publicly accessible webpage (host on itch.io or your own web server) with: 
 - your playable project (WebGL player, or Windows+Mac Standalone downloadables)
-- 1 screenshot, 3 paragraph writeup (~100-200 words)
+- 1 screenshot, 3 paragraph writeup (~100-200 words) **on the webpage!**
 
 1. description of your project
 2. the process of making your project? what happened? what was easy to do? what was hard to do? what did you cut?
 3. relation to some sort of scholarly reading (what makes this a "world"?)
+
+***
+post links to your final project webpage here
+***
+
+                             
 
 ***
 
