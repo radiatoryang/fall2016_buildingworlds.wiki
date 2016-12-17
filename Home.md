@@ -35,7 +35,7 @@ submit one publicly accessible webpage (host on itch.io or your own web server) 
 ***
 post links to your final project webpage here
 
-Yan Hong (Dora) - [Alice's Dream](https://dorahong.itch.io/alices-dream)
+Yan Hong (Dora) - Alice's Dream: https://dorahong.itch.io/alices-dream
 
 
 ***
