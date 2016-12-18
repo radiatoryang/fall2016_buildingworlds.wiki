@@ -39,6 +39,8 @@ Yan Hong (Dora) - Alice's Dream: https://dorahong.itch.io/alices-dream
 
 Jia Zheng - Beyond "UP" https://zhenj197.itch.io/building-world-final-project-beyond-up
 
+Sofia Aronov - "Micro World" https://sofiaaronov.itch.io/butterfly-scales
+
 
 
 ***
