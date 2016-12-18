@@ -36,6 +36,8 @@ submit one publicly accessible webpage (host on itch.io or your own web server) 
 post links to your final project webpage here
 
 Yan Hong (Dora) - Alice's Dream: https://dorahong.itch.io/alices-dream
+Jia Zheng - Beyond "UP" https://zhenj197.itch.io/building-world-final-project-beyond-up
+
 
 
 ***
