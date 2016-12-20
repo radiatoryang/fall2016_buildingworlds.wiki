@@ -68,6 +68,8 @@ Miyeon Kim - "Persepctive Puzzle" ( https://miyeon.itch.io/perspective-puzzle )
 
 Tzui Wu + Xiaomeng Tang - "Controls" https://github.com/wutzui/BuildingWorlds_final/tree/master
 
+Jin Huang - "Time" https://jin-huang.itch.io/time
+
 ***
 
                              
