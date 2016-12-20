@@ -35,6 +35,8 @@ submit one publicly accessible webpage (host on itch.io or your own web server) 
 ***
 post links to your final project webpage here
 
+Jed Segovia - Final - [Rose-Colored Glasses] (https://jedsegovia.itch.io/rose-colored-glasses) 
+
 Mina Rafiee- Tale of 9 cities https://minarafiee.itch.io/final-mina-tale-of-9-cities
 Git: https://github.com/Minarafiee/BuildingWorlds-HWs
 
